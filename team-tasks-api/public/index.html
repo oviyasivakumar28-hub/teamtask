@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Team Tasks</h1>
+  <p id="msg" role="status"></p>
+  <section id="guest">
+    <form id="loginForm">
+      <h2>Log in</h2>
+      <input name="email" type="email" placeholder="Email" aria-label="Email" required>
+      <input name="password" type="password" placeholder="Password" aria-label="Password" required>
+      <button>Log in</button>
+    </form>
+    <form id="registerForm">
+      <h2>Create an account</h2>
+      <input name="name" placeholder="Name" aria-label="Name" required>
+      <input name="email" type="email" placeholder="Email" aria-label="Email" required>
+      <input name="password" type="password" placeholder="Password (8+)"
+             aria-label="Password" required>
+      <button>Register</button>
+    </form>
+  </section>
+  <section id="member" hidden>
+    <p>
+      Hello, <b id="who"></b> <span id="role" class="badge"></span>
+      <button id="logout">Log out</button>
+    </p>
+    <form id="taskForm">
+      <input name="title" placeholder="New task" aria-label="New task" required>
+      <button>Add</button>
+    </form>
+    <h2>My tasks</h2>
+    <ul id="tasks"></ul>
+    <div id="team" hidden><h2>Everybody's tasks</h2><ul id="allTasks"></ul></div>
+    <div id="admin" hidden><h2>Users</h2><ul id="users"></ul></div>
+  </section>
+  <script src="app.js"></script>
+</body>
+</html>

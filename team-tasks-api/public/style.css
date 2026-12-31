@@ -1,0 +1,11 @@
+body { font-family: system-ui; max-width: 680px; margin: 30px auto; padding: 0 16px; }
+h1 { color: #0b3b5c; }
+h2 { font-size: 18px; margin: 18px 0 6px; }
+form { display: flex; flex-wrap: wrap; gap: 8px; }
+form h2 { width: 100%; }
+input, select, button { padding: 8px; font-size: 15px; }
+li { margin: 8px 0; }
+.done { text-decoration: line-through; color: #6b7280; }
+.badge { background: #0b3b5c; color: white; border-radius: 10px; padding: 2px 10px; }
+#msg { color: #b3261e; min-height: 1.4em; }
+li button, li select { margin-left: 6px; }
